@@ -8,8 +8,12 @@ I am Ahan Raj from Ranchi, Jharkhand. I am a 2nd year undergraduate Btech Cse(Ai
 - HTML
 - CSS
 - JavaScript (Learning)
+- java
+- database
 
-## Goals
-- Become a Web Developer
+## Short-time-Goals
 - Participate in Hackathons
 - Build AI Projects
+
+## Long-time-Goals
+-To become a successful Aiml expert
