@@ -16,4 +16,4 @@ I am Ahan Raj from Ranchi, Jharkhand. I am a 2nd year undergraduate Btech Cse(Ai
 - Build AI Projects
 
 ## Long-time-Goals
--To become a successful Aiml expert
+- To become a successful Aiml expert
